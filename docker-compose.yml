@@ -15,7 +15,7 @@ services:
       # Point to the 'db' service defined below
       DATABASE_URI: "postgresql://wab:plasmic@db:5432/wab"
       # Replace with a STRONG, UNIQUE secret for local testing
-      SESSION_SECRET: "local_dev_secret_please_change_me_12345"
+      SESSION_SECRET: ${SESSION_SECRET}
       # Accessible via localhost (port 80 mapped from frontend service)
       REACT_APP_PUBLIC_URL: "http://localhost"
       HOST: "http://localhost"
